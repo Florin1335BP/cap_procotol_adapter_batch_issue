@@ -1,0 +1,33 @@
+POST http://localhost:4005/odata/v4/catalog/$batch
+Content-Type: application/json
+Accept: application/json
+
+{
+    "requests": [
+        {
+            "id": "1",
+            "method": "GET",
+            "url": "/Books"
+        },
+        {
+            "id": "2",
+            "method": "GET",
+            "url": "/Books"
+        },
+        {
+            "id": "3",
+            "method": "GET",
+            "url": "/Books"
+        },
+        {
+            "id": "4",
+            "method": "GET",
+            "url": "/Books"
+        },
+        {
+            "id": "5",
+            "method": "GET",
+            "url": "/Books"
+        }
+    ]
+}
